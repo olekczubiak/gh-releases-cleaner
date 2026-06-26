@@ -16,6 +16,7 @@ async function run(releaseService) {
 
 async function main() {
     const token = core.getInput('token');
+    // Dummy change
     const octokit = github.getOctokit(token);
     const context = github.context;
 
